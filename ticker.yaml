@@ -1,0 +1,247 @@
+show-summary: true
+show-tags: true
+show-fundamentals: true
+show-separator: true
+show-holdings: true
+sort: alpha
+interval: 5
+currency: USD
+currency-summary-only: false
+watchlist:
+  - AAPL # Apple
+  - NET # Cloudflare
+  - TEAM # Atlassian
+  - ESTC # Elastic
+  - BTC-USD # Bitcoin price via Yahoo
+  - SOL-USD # Solana price via Yahoo
+  - BIT-30MAY25-CDE.CB # Bitcoin futures contract price via Coinbase
+  - A # Agilent Technologies
+  - AXON # Axon Enterprise
+  - NTR # Nutrien
+  - SIE.DE # Siemens Healthineers (Frankfurt)
+  - TTD # Trade Desk
+  - MDB # MongoDB
+  - GENI # Genius Sports
+  - HMNT # Hemnet Group
+  - RNOTE # Rednote (ingen officiell ticker, kvar som namn)
+  - GC=F # Gold Dec 25 (COMEX)
+  - SI=F # Silver Dec 25 (COMEX)
+  - CL=F # Crude Oil Dec 25 (NYMEX)
+  - NG=F # Natural Gas Dec 25 (NYMEX)
+  - ES=F # S&P 500 Futures
+  - ^VIX # Volatility Index
+  - SNAP # Snap Inc
+  - NVDA # Nvidia
+  - TSLA # Tesla
+  - MSFT # Microsoft
+  - GOOGL # Alphabet (Google)
+  - AMZN # Amazon
+  - META # Meta Platforms
+  - APP # Applovin
+  - AMD # Advanced Micro Devices
+  - ETH-USD # Ethereum
+  - HACK.st # ETF för cybersäkerhet (Hacksaw saknar ticker, HACK är ETF)
+  - EL # Estee Lauder
+  - UNH # UnitedHealth Group
+  - HOOD # Robinhood
+  - KYIV # Ingen officiell ticker, kvar som namn
+  - SLYG.DE
+
+watchlist-groups:
+
+lots:
+  - symbol: "AAPL"
+    quantity: 10.0
+    unit_cost: 150.00
+  - symbol: "ABNB"
+    quantity: 35.0
+    unit_cost: 146.00
+  - symbol: "ARKW"
+    quantity: 20.0
+    unit_cost: 152.25
+  - symbol: "ARKW"
+    quantity: 20.0
+    unit_cost: 145.35
+    fixed_cost: 7.00 # e.g. brokerage commission fee
+  - symbol: "EL"
+
+groups:
+  - name: crypto
+    watchlist:
+      - BTC-USD # Bitcoin
+      - ETH-USD # Ethereum
+      - SOL-USD # Solana
+      - ADA-USD # Cardano
+      - XRP-USD # Ripple
+      - DOGE-USD # Dogecoin
+      - AVAX-USD # Avalanche
+      - DOT-USD # Polkadot
+      - MATIC-USD # Polygon
+      - LTC-USD # Litecoin
+      - SHIB-USD # Shiba Inu
+      - VGX-USD # Voyager Token
+      - LINK-USD # Chainlink
+      - UNI-USD # Uniswap
+      - XMR-USD # Monero
+      - BCH-USD # Bitcoin Cash
+      - XLM-USD # Stellar
+      - TRX-USD # TRON
+      - APE-USD # ApeCoin
+      - SAND-USD # The Sandbox
+      - AXS-USD # Axie Infinity
+    holdings:
+      - symbol: SOL1-USD
+        quantity: 17
+        unit_cost: 159.10
+  - name: index
+    watchlist:
+      - ^GSPC # S&P 500 (USA)
+      - ^DJI # Dow Jones Industrial Average (USA)
+      - ^IXIC # NASDAQ Composite (USA)
+      - URTH # MSCI World (ETF)
+      - EEM # MSCI Emerging Markets (ETF)
+      - ^OMX # OMXS30 (Sverige)
+      - SX5E # Euro Stoxx 50
+      - DAX # DAX (Tyskland)
+      - FTSE # FTSE 100 (Storbritannien)
+      - ^N225 # Nikkei 225 (Japan)
+      - ^HSI # Hang Seng (Hongkong)
+      - 000001.SS # Shanghai Composite (Kina)
+      - ES=F # S&P 500 Futures
+      - ^VIX # Volatility Index
+    holdings:
+      - symbol: ES=F
+        quantity: 1.0
+        unit_cost: 4000.00
+  - name: commodities
+    watchlist:
+      - BZ=F # Brent Crude Oil
+      - CL=F # WTI Crude Oil
+      - NG=F # Natural Gas
+      - COAL # Kol (ingen officiell ticker, placeholder)
+      - GC=F # Guld
+      - SI=F # Silver
+      - PL=F # Platina
+      - PA=F # Palladium
+      - HG=F # Koppar
+      - ALUM # Aluminium (ingen officiell ticker, placeholder)
+      - NI=F # Nickel
+      - ZNC # Zink (ingen officiell ticker, placeholder)
+      - TIN # Tenn (ingen officiell ticker, placeholder)
+      - ZW=F # Vete
+      - ZC=F # Majs
+      - ZS=F # Soja
+      - KC=F # Kaffe
+      - CC=F # Kakao
+      - SB=F # Socker
+      - CT=F # Bomull
+    holdings:
+      - symbol: GC=F
+        quantity: 2.0
+        unit_cost: 1800.00
+      - symbol: SI=F
+        quantity: 5.0
+        unit_cost: 22.50
+  - name: valutor
+    watchlist:
+      - USDSEK=X # US Dollar / Swedish Krona
+      - EURSEK=X # Euro / Swedish Krona
+      - EURUSD=X # Euro / US Dollar
+      - USDJPY=X # US Dollar / Japanese Yen
+      - GBPUSD=X # British Pound / US Dollar
+      - USDCHF=X # US Dollar / Swiss Franc
+      - AUDUSD=X # Australian Dollar / US Dollar
+      - USDCAD=X # US Dollar / Canadian Dollar
+      - CNYUSD=X # Chinese Yuan / US Dollar
+      - NOKSEK=X # Norwegian Krone / Swedish Krona
+  - name: stock-tech
+    watchlist:
+      - AAPL # Apple
+      - MSFT # Microsoft
+      - NVDA # Nvidia
+      - GOOGL # Alphabet (Google)
+      - META # Meta Platforms
+      - AMZN # Amazon
+      - TSLA # Tesla
+      - NET # Cloudflare
+      - TEAM # Atlassian
+      - MDB # MongoDB
+      - APP # Applovin
+      - AMD # Advanced Micro Devices
+      - SNAP # Snap Inc
+      - HOOD # Robinhood
+      - TTD # Trade Desk
+      - GENI # Genius Sports
+      - AXON # Axon Enterprise
+      - HMNT # Hemnet Group
+      - RNOTE # Rednote (ingen officiell ticker, kvar som namn)
+  - name: stock-sverige
+    watchlist:
+      - EVO.ST # Evolution Gaming
+      - HMNT # Hemnet Group
+      - INDU-A.ST # Industrivärden
+      - HEXA-B.ST # Hexagon
+      - SINCH.ST # Sinch
+      - SAND.ST # Sandvik
+      - VOLV-B.ST # Volvo Group
+      - SECU-B.ST # Securitas
+      - EPI-A.ST # Epiroc
+      - HMB.ST # H&M
+      - INVEST.ST # Investor AB
+      - ATCO-A.ST # Atlas Copco
+      - SKF-B.ST # SKF
+      - SWMA.ST # Swedish Match
+      - TELIA.ST # Telia Company
+      - ALFA.ST # Alfa Laval
+      - spot
+  - name: stock-euro
+    watchlist:
+      - DAI.DE # Mercedes-Benz Group (Daimler)
+      - SAP.DE # SAP
+      - SIE.DE # Siemens
+      - AIR.PA # Airbus
+      - OR.PA # L'Oréal
+      - SAN.PA # Sanofi
+      - ASML.AS # ASML Holding
+      - ADYEN.AS # Adyen
+      - BAYN.DE # Bayer
+      - BAS.DE # BASF
+      - VOW3.DE # Volkswagen
+      - ENEL.MI # Enel
+      - ISP.MI # Intesa Sanpaolo
+      - MC.PA # LVMH
+      - SU.PA # Schneider Electric
+      - BNP.PA # BNP Paribas
+      - DBK.DE # Deutsche Bank
+      - RNO.PA # Renault
+      - ALV.DE # Allianz
+      - IFX.DE # Infineon Technologies
+  - name: stock-non-tech-usa
+    watchlist:
+      - UNH # UnitedHealth Group
+      - EL # Estee Lauder
+      - KO # Coca-Cola
+      - PG # Procter & Gamble
+      - JNJ # Johnson & Johnson
+      - PFE # Pfizer
+      - WMT # Walmart
+      - MCD # McDonald's
+      - HD # Home Depot
+      - CVX # Chevron
+      - XOM # Exxon Mobil
+      - CAT # Caterpillar
+      - JPM # JPMorgan Chase
+      - BAC # Bank of America
+      - GS # Goldman Sachs
+      - T # AT&T
+      - VZ # Verizon
+      - C # Citigroup
+      - DIS # Disney
+      - NKE # Nike
+      - MMM # 3M
+      - IBM # IBM (kan diskuteras, ej ren tech)
+
+
+
+
+
